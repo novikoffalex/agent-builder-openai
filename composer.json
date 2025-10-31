@@ -1,0 +1,15 @@
+{
+  "name": "wanttopay/manychat-openai-webhook",
+  "description": "PHP webhook for ManyChat integrated with OpenAI Responses API",
+  "type": "project",
+  "require": {
+    "php": ">=8.0",
+    "ext-curl": "*"
+  },
+  "config": {
+    "optimize-autoloader": true,
+    "sort-packages": true
+  }
+}
+
+
